@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <!-- Center: 100, 100 -->
+  
+  <defs>
+    <!-- Path for Top Text -->
+    <path id="topCurve" d="M 30,100 A 70,70 0 0,1 170,100" fill="transparent" />
+    <!-- Path for Bottom Text -->
+    <path id="bottomCurve" d="M 30,100 A 70,70 0 0,0 170,100" fill="transparent" />
+  </defs>
+
+  <!-- Bird Icon (Vector Traced Aesthetic) -->
+  <path d="M 85,105 
+           C 80,108 75,115 70,118
+           C 65,121 58,122 55,122
+           C 52,122 50,121 50,119
+           C 50,117 55,113 58,110
+           C 60,108 55,108 52,105
+           C 49,102 55,98 58,95
+           C 61,92 58,90 55,87
+           C 52,84 65,84 75,88
+           C 80,90 85,75 80,65
+           C 78,60 85,60 90,62
+           C 95,64 102,78 105,85
+           C 108,92 115,95 125,98
+           C 135,101 150,98 160,95
+           C 165,94 170,95 165,102
+           C 160,109 135,125 120,135
+           C 105,145 80,140 70,135
+           C 65,133 62,135 65,140
+           C 68,145 78,150 85,155
+           C 92,160 85,165 80,162
+           C 75,159 65,150 60,145
+           C 55,140 58,135 65,130
+           C 72,125 85,115 85,115
+           Z" 
+        fill="none" 
+        stroke="#024d3a" 
+        stroke-width="1.8" 
+        stroke-linecap="round" 
+        stroke-linejoin="round" />
+  
+  <!-- Bird Eye -->
+  <circle cx="140" cy="100.5" r="1.5" fill="#024d3a" />
+
+  <!-- Typography -->
+  <text font-family="Arial, sans-serif" font-weight="bold" font-size="14" letter-spacing="1" fill="#024d3a">
+    <textPath href="#topCurve" xlink:href="#topCurve" startOffset="50%" text-anchor="middle">
+      ST. MAMA NIG. LTD
+    </textPath>
+  </text>
+  
+  <text font-family="Arial, sans-serif" font-weight="bold" font-size="12" letter-spacing="1" fill="#024d3a">
+    <textPath href="#bottomCurve" xlink:href="#bottomCurve" startOffset="50%" text-anchor="middle" side="right" dy="15">
+      WE BRING YOU HAPPINESS
+    </textPath>
+  </text>
+</svg>
